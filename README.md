@@ -1,6 +1,6 @@
 # Projeto Web: primeiros passos em Flask
 
-Exercícios de aula em que aprendi rotas, templates e formulários com Flask. O que pratiquei aqui serviu de base para a [Biblioteca Virtual](https://github.com/ManuelaMariano/biblioteca-virtual).
+Exercícios de aula em que aprendi rotas, templates e formulários com Flask. O projeto seguinte em Flask com banco de dados é a [Biblioteca Virtual](https://github.com/ManuelaMariano/biblioteca-virtual).
 
 ![Resultado da calculadora](docs/calculadora.png)
 
