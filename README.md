@@ -34,5 +34,4 @@ Abra <http://127.0.0.1:5000/formulario>.
 
 ## Próximos passos
 
-- [ ] Tratar a divisão por zero e os campos vazios na calculadora.
 - [ ] Usar um template base para evitar HTML repetido.

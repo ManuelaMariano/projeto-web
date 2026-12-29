@@ -101,13 +101,22 @@ def formulario():
 
     if request.method == "POST":
         nome = request.form.get('nome','Nada enviado')
-        num1 = int(request.form['numero1'])
-        num2 = float(request.form['numero2'])
+
+        try:
+            num1 = int(request.form.get('numero1', ''))
+            num2 = float(request.form.get('numero2', ''))
+        except ValueError:
+            return render_template('formulario.html', erro='Preencha os dois números.')
 
         soma = num1 + num2
         sub = num1 - num2
         mult = num1 * num2
-        div = num1 / num2
+
+        # Nenhum número pode ser dividido por zero
+        if num2 == 0:
+            div = 'impossível (divisão por zero)'
+        else:
+            div = num1 / num2
 
         return redirect(url_for('exibir_resultado',nome=nome,soma=soma,sub=sub,mult=mult,div=div))
 
